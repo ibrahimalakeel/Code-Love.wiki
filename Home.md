@@ -4,4 +4,4 @@
 
 ### Programming is my life und i live my life :) 
 
-### > _> learn Programming and programming will teach you how to think :) _
+**> learn Programming and programming will teach you how to think > _>**
