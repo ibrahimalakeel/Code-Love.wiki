@@ -1,4 +1,4 @@
-# This site is made by Ibrahim 
+# This site is based on HTML, CSS, CSS3
 
 **I made this site to practice, what i learned**
 
